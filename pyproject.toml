@@ -1,0 +1,13 @@
+[project]
+name = "agentes-fase0"
+version = "0.1.0"
+description = "Fase 0 — Python de engenharia atraves do loop cru (8 semanas)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=1.0.0",
+    "python-dotenv>=1.2.3",
+]
+
+[tool.uv]
+package = false
